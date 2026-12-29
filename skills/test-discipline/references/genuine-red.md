@@ -52,11 +52,10 @@ Take each check, branch or rule the code implements, neuter exactly that one in
 the subject where it lives, run the test files that exercise the subject, and
 record which tests go red. Find those files by grepping the test tree for the
 mutated function or symbol name and for each other name a test reaches the
-subject by. This is the exception to `drill:dispatch`, which scopes an agent to
-the test files it touched: a guard pinned only in an untouched file survives a
-run that skips it, and gets deleted as a guard doing nothing. The full suite
-stays the commit gate's, once, before the commit. Three things come out of the
-run that reading the tests cannot give you:
+subject by. Do not stop at the test files the agent touched: a guard pinned only
+in an untouched file survives a run that skips it, and gets deleted as a guard
+doing nothing. The full suite stays the commit gate's, once, before the commit.
+Three things come out of the run that reading the tests cannot give you:
 
 - **A mutation nothing catches** names a behaviour the tests in the run leave
   unpinned. A test file the grep missed can still pin it.
