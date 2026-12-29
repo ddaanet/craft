@@ -45,7 +45,7 @@ Each one also says what it is *not* for, and means it:
 ## Setup
 
 ```
-/plugin marketplace add ddaanet/claude-plugins
+/plugin marketplace add ddaanet/plugins
 /plugin install craft@ddaanet
 ```
 
